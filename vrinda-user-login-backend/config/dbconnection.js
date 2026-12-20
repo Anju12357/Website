@@ -1,29 +1,22 @@
+
 const { Sequelize } = require("sequelize");
 
 const sequelize = new Sequelize(
-  process.env.MYSQL_DATABASE,
-  process.env.MYSQL_USER,
-  process.env.MYSQL_PASSWORD,
+  process.env.DB_NAME,
+  process.env.DB_USER,
+  process.env.DB_PASSWORD,
   {
-    host: process.env.MYSQL_HOST,
+    host: process.env.DB_HOST,
     dialect: "mysql",
-    port: process.env.MYSQL_PORT || 3306,
+    port: Number(process.env.DB_PORT || 4000),
+    dialectOptions: {
+      ssl: {
+        minVersion: "TLSv1.2",
+        rejectUnauthorized: true
+      }
+    },
+    logging: false
   }
 );
-
-const crypto = require("crypto");
-
-console.log("DB CONFIG:", {
-  host: process.env.MYSQL_HOST,
-  port: process.env.MYSQL_PORT,
-  database: process.env.MYSQL_DATABASE,
-  user: process.env.MYSQL_USER,
-  passwordSet: !!process.env.MYSQL_PASSWORD,
-  passwordLength: process.env.MYSQL_PASSWORD?.length,
-  passwordHash: crypto
-    .createHash("sha256")
-    .update(process.env.MYSQL_PASSWORD || "")
-    .digest("hex")
-});
 
 module.exports = sequelize;
