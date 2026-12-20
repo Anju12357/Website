@@ -287,7 +287,7 @@ const sidebarItems = [
   const fetchUser = async () => {
     try {
       const response = await axios.get(
-        "https://website-v1t1.onrender.com/auth/me",
+        "https://website-1-rof2.onrender.com/auth/me",
         {
           withCredentials: true,
         }
@@ -353,7 +353,7 @@ const sidebarItems = [
       setNotificationLoading(true);
 
       const response = await axios.get(
-        "https://website-v1t1.onrender.com/notifications",
+        "https://website-1-rof2.onrender.com/notifications",
         {
           withCredentials: true,
         }
@@ -418,7 +418,7 @@ useEffect(() => {
       setSearchLoading(true);
 
       const response = await axios.post(
-        "https://website-v1t1.onrender.com/webservices/users/search-users",
+        "https://website-1-rof2.onrender.com/webservices/users/search-users",
         {
           search: search.trim(),
         },
@@ -471,7 +471,7 @@ useEffect(() => {
   const markNotificationAsRead = async (id) => {
     try {
       await axios.post(
-        "https://website-v1t1.onrender.com/notifications/read",
+        "https://website-1-rof2.onrender.com/notifications/read",
         {
           id,
         },
@@ -609,7 +609,7 @@ useEffect(() => {
       );
 
       const response = await axios.post(
-        "https://website-v1t1.onrender.com/webservices/users/change-password",
+        "https://website-1-rof2.onrender.com/webservices/users/change-password",
         {
           id: user.id,
           password: newPassword,

@@ -58,7 +58,7 @@ import {
 } from "../permissions";
 
 
-const API = "https://website-v1t1.onrender.com";
+const API = "https://website-1-rof2.onrender.com";
 
 const ENDPOINTS = {
   me: "/auth/me",

@@ -233,7 +233,7 @@ const handleLogin = async (e) => {
 
     const response =
       await axios.post(
-        "https://website-v1t1.onrender.com/login",
+        "https://website-1-rof2.onrender.com/login",
         {
           email:
             email.trim(),
@@ -286,7 +286,7 @@ const handleLogin = async (e) => {
 
     const authResponse =
       await axios.get(
-        "https://website-v1t1.onrender.com/auth/me",
+        "https://website-1-rof2.onrender.com/auth/me",
         {
           withCredentials: true,
         }
