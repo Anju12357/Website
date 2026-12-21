@@ -9,7 +9,7 @@ A full-stack Employee Management System built with React, Node.js, Fastify and M
   Demo Login
 
 Email: anju@gmail.com
-Password: Demo@123
+Password: Anju@2004
 
 ##  Technologies
 
