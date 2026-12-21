@@ -71,6 +71,7 @@ fastify.register(fastifyCors, {
     "http://localhost:5174",
     "http://localhost:3001",
     "https://website-qz75.vercel.app",
+    "https://employee-management-system-alpha-flax.vercel.app",
   ],
 
   credentials: true,
@@ -209,6 +210,17 @@ fastify.register(
     prefix: "/uploads/",
   }
 );
+
+// ======================================================
+// HEALTH CHECK
+// ======================================================
+
+fastify.get("/health", async () => {
+  return {
+    status: "OK",
+    message: "Backend is running",
+  };
+});
 
 
 // ======================================================
